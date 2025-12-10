@@ -1,0 +1,15 @@
+# Calculator
+
+Create a command-line calculator that:
+
+1. Reads two numbers from command line arguments
+2. Reads an operator (+, -, *, /) from the third argument
+3. Performs the calculation
+4. Prints the result to stdout
+5. Handles division by zero gracefully (print "Error: Division by zero")
+6. If wrong number of arguments, print "Usage: calc <num1> <operator> <num2>"
+
+Example:
+  ./calc 5 + 3   -> prints "8"
+  ./calc 10 / 2  -> prints "5"
+  ./calc 10 / 0  -> prints "Error: Division by zero"
